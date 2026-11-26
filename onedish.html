@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha256-fx038NkLY4U1TCrBDiu5FWPEa9eiZu01EiLryshJbCo=" crossorigin="anonymous">
+  <title>何食べよ</title>
+</head>
+<body class="bg-success-subtle">
+    <header>
+      <nav class="navbar bg-success" data-bs-theme="dark">
+        <div class="container-fluid">
+          <a class="navbar-brand mb-0 h1">何食べようね</a>
+          <span class="navbar-text">Today's soup is soup of the day</span>
+        </div>
+      </nav>
+    </header>
+
+  <div class="container pt-5">
+    <h1>本日のメニューは</h1>
+
+  <!--主菜-->
+      <div class="row">
+        <div class="col-sm-6">
+          <div class="card mt-3">
+            <h2 class="card-header">主菜</h2>
+              <div class="card-body">
+                <h3 class="card-text" id="result-main-area"></h3>
+                <a href="#" class="btn btn-success btn-sm" id="main-btn">抽選する</a>
+              </div>
+          </div>
+        </div>
+
+  <!--副菜-->
+        <div class="col-sm-6">
+          <div class="card mt-3">
+            <h2 class="card-header">副菜</h2>
+              <div class="card-body">
+                <h3 class="card-text" id="result-sub-area"></h3>
+                <a href="#" class="btn btn-success btn-sm" id="sub-btn">抽選する</a>
+              </div>
+          </div>
+        </div>
+      </div>
+
+  <!--汁物-->
+      <div class="row">
+        <div class="col-sm-6">
+          <div class="card mt-3">
+            <h2 class="card-header">汁物</h2>
+              <div class="card-body">
+                <h3 class="card-text" id="result-soup-area"></h3>
+                <a href="#" class="btn btn-success btn-sm" id="soup-btn">抽選する</a>
+              </div>
+          </div>
+        </div>
+
+  <!--麺類-->
+
+        <div class="col-sm-6">
+          <div class="card mt-3">
+            <h2 class="card-header">麺類</h2>
+              <div class="card-body">
+                <h3 class="card-text" id="result-noodle-area"></h3>
+                <a href="#" class="btn btn-success btn-sm" id="noodle-btn">抽選する</a>
+              </div>
+          </div>
+        </div>
+      </div>
+
+  <!--丼もの-->
+      <div class="row">
+        <div class="col-sm-6">
+          <div class="card mt-3">
+            <h2 class="card-header">丼もの</h2>
+              <div class="card-body">
+                <h3 class="card-text" id="result-donburi-area"></h3>
+                <a href="#" class="btn btn-success btn-sm" id="donburi-btn">抽選する</a>
+              </div>
+          </div>
+        </div>
+      </div>
+    
+  </div>
+
+<div class="row justify-content-center">
+  <div class="col-md-8">
+    <div class="card mt-5" >
+      <div class="card-body">
+        <h5 class="card-title">おすすめのレシピサイト</h5>
+        <a href="https://cookpad.com/jp" class="card-link">cookpad</a>
+        <a href="https://www.kurashiru.com/" class="card-link">クラシル</a>
+        <a href="https://delishkitchen.tv/" class="card-link">デリッシュキッチン</a>
+        <a href="https://www.kyounoryouri.jp/" class="card-link">みんなのきょうの料理</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <script src="onedish.js"></script>
+</body>
+</html>
